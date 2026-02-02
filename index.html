@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>✨ Smart To-Do List</h2>
+
+    <div class="top-controls">
+        <input type="text" id="taskInput" placeholder="Enter a new task...">
+        <select id="category">
+            <option value="Work">Work</option>
+            <option value="Study">Study</option>
+            <option value="Personal">Personal</option>
+        </select>
+        <button id="addBtn">Add</button>
+    </div>
+
+    <p id="progress">0 / 0 Completed</p>
+
+    <ul id="taskList"></ul>
+
+    <button id="themeToggle">🌙 Toggle Dark Mode</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
